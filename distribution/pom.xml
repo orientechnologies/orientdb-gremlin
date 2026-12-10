@@ -15,12 +15,12 @@
     <parent>
         <groupId>com.orientechnologies</groupId>
         <artifactId>orientdb-gremlin-parent</artifactId>
-        <version>3.2.60-SNAPSHOT</version>
+        <version>3.2.59-SNAPSHOT</version>
         <relativePath>../</relativePath>
     </parent>
     <groupId>com.orientechnologies</groupId>
     <artifactId>orientdb-tp3</artifactId>
-    <version>3.2.60-SNAPSHOT</version>
+    <version>3.2.59-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <name>OrientDB Community Distribution TinkerPop 3</name>

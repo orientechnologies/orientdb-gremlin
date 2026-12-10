@@ -18,7 +18,7 @@
     <name>OrientDB Gremlin</name>
     <groupId>com.orientechnologies</groupId>
     <artifactId>orientdb-gremlin-parent</artifactId>
-  <version>3.2.60-SNAPSHOT</version>
+  <version>3.2.59-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <description>OrientDB Gremlin integration implementation</description>
